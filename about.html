@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2de",
+                    "on-primary-fixed-variant": "#5c403a",
+                    "on-primary-container": "#c19c94",
+                    "on-secondary-fixed-variant": "#7c2e00",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#504442",
+                    "on-tertiary-fixed": "#301400",
+                    "inverse-surface": "#30312e",
+                    "secondary-container": "#fc7127",
+                    "surface": "#fbf9f5",
+                    "primary-container": "#4e342e",
+                    "surface-dim": "#dbdad6",
+                    "surface-container": "#efeeea",
+                    "on-tertiary-fixed-variant": "#713700",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#e5beb5",
+                    "primary-fixed": "#ffdad2",
+                    "on-surface": "#1b1c1a",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fbf9f5",
+                    "on-error": "#ffffff",
+                    "tertiary": "#3e1b00",
+                    "primary": "#361f1a",
+                    "secondary-fixed-dim": "#ffb595",
+                    "outline-variant": "#d4c3bf",
+                    "on-primary": "#ffffff",
+                    "background": "#fbf9f5",
+                    "surface-container-high": "#eae8e4",
+                    "secondary-fixed": "#ffdbcd",
+                    "primary-fixed-dim": "#e5beb5",
+                    "on-secondary-container": "#5c2000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-container-low": "#f5f3ef",
+                    "outline": "#827471",
+                    "surface-tint": "#755750",
+                    "secondary": "#a23f00",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary-container": "#f4892d",
+                    "tertiary-container": "#5e2d00",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc5",
+                    "tertiary-fixed-dim": "#ffb783",
+                    "on-secondary-fixed": "#351000",
+                    "on-primary-fixed": "#2b1611",
+                    "inverse-on-surface": "#f2f0ed",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<nav class="bg-stone-50/80 backdrop-blur-2xl dark:bg-stone-950/80 docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-8 py-5 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<div class="hidden md:flex gap-12 items-center">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="menu.html">Menu</a>
+<a class="text-amber-900 dark:text-amber-500 font-bold border-b border-amber-900 dark:border-amber-500 pb-1" href="about.html">About</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="gallery.html">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="contact.html">Contact</a>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded hover:opacity-80 transition-opacity duration-300 scale-95 active:scale-90 transition-transform">Order Now</button>
+</div>
+<div class="md:hidden">
+<span class="material-symbols-outlined text-stone-900">menu</span>
+</div>
+</div>
+</nav>
+<main>
+<section class="relative min-h-[819px] flex items-center justify-center overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 grid md:grid-cols-12 gap-8 items-center w-full">
+<div class="md:col-span-7 z-10">
+<h1 class="text-6xl md:text-8xl font-serif italic mb-6 leading-tight tracking-tight">The <br/>Sensory Curator</h1>
+<p class="text-xl md:text-2xl font-body font-light text-on-surface-variant max-w-xl leading-relaxed">
+                        An editorial approach to the morning ritual. We don't just brew coffee; we curate moments of profound clarity.
+                    </p>
+</div>
+<div class="md:col-span-5 relative">
+<div class="aspect-[4/5] bg-surface-container-low rounded-lg overflow-hidden shadow-2xl">
+<img class="w-full h-full object-cover" data-alt="Close-up of a minimalist ceramic coffee cup with steam rising, set against a background of textured linen and soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC86RhxikF0P69FwwN4vUkCCSW4jU295BG_LsLVAhlpyHpR4PeUW5hmLv9jv-nfnyFxkjD0kvt3TWUzbfi_sMZ0KuKjAZf0DSpTwvXV7OcoygWpL5hdRVYWbMk3yYHMmdKpaUvZsLcPVc6typinMspOTiHwyjD7SjfQLda-WIl5lv3PwDIWjeoin9yEwb1N8IWBGmVybK1EoZIj_DdrNpON_KCKshXOn-9YL1g3dBH-jTM9UDMK11iipCRrrR8vPdMai2Zv0ZznerM"/>
+</div>
+<div class="absolute -bottom-8 -left-8 md:-left-16 bg-surface-container-lowest p-8 rounded shadow-xl max-w-xs hidden md:block">
+<p class="font-serif italic text-lg leading-snug">"Every bean tells a story. We are simply the editors of its final chapter."</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-24 items-center">
+<div class="order-2 md:order-1">
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-[3/4] rounded-lg overflow-hidden translate-y-12">
+<img class="w-full h-full object-cover" data-alt="Aerial view of lush green coffee plantation in Ethiopia with rolling hills and soft tropical mist at dawn" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDogMEFIldWnFASRgAewtwlrsU7PAESexxg7yjNbeFNtcncICvTPGK8-6zkIoWNOpnjlxLO5ReZoNu1s-C5HesODM5aNMhLXHzcV73Ibtx0DdApaaL7GUDLZpD7NaZUNASg-pXh0T1SFCM0yE5HXxLJ6rgZitu6nAqnMMePk-UQcUMdJvMzJfTFc2nVHjPgjfG7A2OMa_OZMih06f1P96pzs8124JNv8Pt-1mss2yGxAUx4SOgMLRLfqqBvtZRdTwK342Bfd58jSUQ"/>
+</div>
+<div class="aspect-[3/4] rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Hands of a coffee farmer gently holding sun-dried coffee cherries in a rustic wooden bowl under warm natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiXqapoKnQx79gkMokt5wnlsc3Bvq4ORo_17VyY_q0ko5X7d5Z7eQhb9yVepFXGwEbnlNpHRthvG1nl2THNbuLdxftGebKlNPL67bhmNI1oTQyqIJICjJmvw8DqnVC7WR1VrJj2POBVauefnBKStGqJFdHPlIbU5KDf0jV0MxFL5gNt_rHgqZ4TYZrqQzb_FAMGmAPuiAzZ7S0MXUd0Ibqqwo_4iNPWP3L74wRGANfZl4UOmlsXtK1nSt1NpRsoVSMGyRMWLQD9Io"/>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2">
+<span class="text-secondary font-label uppercase tracking-[0.3em] text-sm mb-4 block">Chapter One</span>
+<h2 class="text-4xl md:text-5xl font-serif italic mb-8">Intentional Sourcing</h2>
+<div class="space-y-6 text-on-surface-variant font-body leading-loose text-lg">
+<p>Our journey begins in high-altitude micro-climates where the air is thin and the flavor is concentrated. We partner exclusively with small-hold estates that practice regenerative agriculture.</p>
+<p>We don't just buy beans; we invest in lineages. Each harvest is selected for its unique sensory profile—the 'terroir' that defines the soul of the cup.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid md:grid-cols-12 gap-12 items-center">
+<div class="md:col-span-5">
+<span class="text-secondary font-label uppercase tracking-[0.3em] text-sm mb-4 block">Chapter Two</span>
+<h2 class="text-4xl md:text-5xl font-serif italic mb-8">The Roast: <br/>A Gentle Dialogue</h2>
+<div class="space-y-6 text-on-surface-variant font-body leading-loose text-lg">
+<p>In our roasting room, technology meets intuition. We employ a profile that prioritizes sweetness and clarity over intensity. </p>
+<p>Our signature 'light-medium' roast preserves the volatile aromatics that define specialty coffee. We treat the flame as a sculptor's chisel, revealing the form already hidden within the bean.</p>
+</div>
+</div>
+<div class="md:col-span-7 bg-primary-container p-1 rounded-lg">
+<div class="aspect-video rounded-lg overflow-hidden">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Moody cinematic shot of a professional coffee roaster with glowing amber embers visible, roasting beans in a vintage industrial setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8ruuiy5eWu3cJTNdPgE0bmd3o8V9ZRqitCuqqpnu35gR-Lm4C7SURaxIbLKe9yYwIB2QgsiiSrAkSnfdzXqkkXtEZGDaHXfFDVkJRUl55c1cxw8oUlZ15hwS4IPLS86vyclyNBxGcATFCLYSrJMMcdQXtvesIKMQZD7MhQv5hWubHaQQdNzGDkk1UvxkE1dGek942HHMWVD8IiqlreTKBFt1WAivHylgqoY-DN8ZSacGnBZ_1TgQ9wW9J61pDgGxxDnqfAWCFvA8"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-32 bg-surface-container-high relative overflow-hidden">
+<div class="max-w-4xl mx-auto px-8 text-center relative z-10">
+<span class="text-secondary font-label uppercase tracking-[0.3em] text-sm mb-6 block">Our Mission</span>
+<h2 class="text-5xl md:text-7xl font-serif italic mb-12">To make the invisible felt.</h2>
+<div class="space-y-8 text-xl font-body font-light leading-relaxed text-on-surface">
+<p>The Editorial Café was founded on the belief that the modern world is too loud. We provide the silence, the space, and the sensory focus required to truly experience the present.</p>
+<p>Every element of our space—from the acoustic dampening of our stone walls to the weight of our custom-thrown ceramic mugs—is designed to center you.</p>
+</div>
+</div>
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/5 rounded-full blur-3xl -mr-32 -mt-32"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary/5 rounded-full blur-3xl -ml-48 -mb-48"></div>
+</section>
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-12 rounded shadow-none group hover:bg-primary transition-colors duration-500">
+<h3 class="text-2xl font-serif italic mb-4 group-hover:text-on-primary">The Library</h3>
+<p class="text-on-surface-variant group-hover:text-on-primary/80">A curated collection of independent journals and tactile literature to accompany your brew.</p>
+</div>
+<div class="bg-surface-container-lowest p-12 rounded shadow-none group hover:bg-primary transition-colors duration-500">
+<h3 class="text-2xl font-serif italic mb-4 group-hover:text-on-primary">The Studio</h3>
+<p class="text-on-surface-variant group-hover:text-on-primary/80">A quiet zone for deep work, strictly free of artificial notification sounds.</p>
+</div>
+<div class="bg-surface-container-lowest p-12 rounded shadow-none group hover:bg-primary transition-colors duration-500">
+<h3 class="text-2xl font-serif italic mb-4 group-hover:text-on-primary">The Garden</h3>
+<p class="text-on-surface-variant group-hover:text-on-primary/80">An outdoor sanctuary where the sensory experience meets the organic world.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-stone-100 dark:bg-stone-950 w-full py-16">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<a href="index.html" class="text-xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<div class="flex gap-8">
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Instagram</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Facebook</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Privacy</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Terms</a>
+</div>
+<div class="font-sans text-xs uppercase tracking-widest text-stone-800 dark:text-stone-200">
+                © 2024 The Editorial Café. Curated with Intention.
+            </div>
+</div>
+</footer>
+</body></html>

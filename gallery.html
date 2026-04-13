@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2de",
+                    "on-primary-fixed-variant": "#5c403a",
+                    "on-primary-container": "#c19c94",
+                    "on-secondary-fixed-variant": "#7c2e00",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#504442",
+                    "on-tertiary-fixed": "#301400",
+                    "inverse-surface": "#30312e",
+                    "secondary-container": "#fc7127",
+                    "surface": "#fbf9f5",
+                    "primary-container": "#4e342e",
+                    "surface-dim": "#dbdad6",
+                    "surface-container": "#efeeea",
+                    "on-tertiary-fixed-variant": "#713700",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#e5beb5",
+                    "primary-fixed": "#ffdad2",
+                    "on-surface": "#1b1c1a",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fbf9f5",
+                    "on-error": "#ffffff",
+                    "tertiary": "#3e1b00",
+                    "primary": "#361f1a",
+                    "secondary-fixed-dim": "#ffb595",
+                    "outline-variant": "#d4c3bf",
+                    "on-primary": "#ffffff",
+                    "background": "#fbf9f5",
+                    "surface-container-high": "#eae8e4",
+                    "secondary-fixed": "#ffdbcd",
+                    "primary-fixed-dim": "#e5beb5",
+                    "on-secondary-container": "#5c2000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-container-low": "#f5f3ef",
+                    "outline": "#827471",
+                    "surface-tint": "#755750",
+                    "secondary": "#a23f00",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary-container": "#f4892d",
+                    "tertiary-container": "#5e2d00",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc5",
+                    "tertiary-fixed-dim": "#ffb783",
+                    "on-secondary-fixed": "#351000",
+                    "on-primary-fixed": "#2b1611",
+                    "inverse-on-surface": "#f2f0ed",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Noto Serif', serif; }
+        .gallery-masonry {
+            columns: 1;
+            column-gap: 2rem;
+        }
+        @media (min-width: 768px) { .gallery-masonry { columns: 2; } }
+        @media (min-width: 1024px) { .gallery-masonry { columns: 3; } }
+        .gallery-item {
+            break-inside: avoid;
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-secondary-fixed-dim">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 sticky z-50 bg-stone-50/80 backdrop-blur-2xl dark:bg-stone-950/80">
+<div class="flex justify-between items-center w-full px-8 py-5 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<nav class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="menu.html">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="about.html">About</a>
+<a class="text-amber-900 dark:text-amber-500 font-bold border-b border-amber-900 dark:border-amber-500 pb-1" href="gallery.html">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="contact.html">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg font-label font-semibold hover:opacity-80 transition-opacity duration-300 scale-95 active:scale-90 transition-transform">
+                Order Now
+            </button>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-8 py-20">
+<!-- Hero Title Section -->
+<section class="mb-24 text-left max-w-3xl">
+<h1 class="text-6xl md:text-8xl italic mb-8 leading-tight">Visual Journal</h1>
+<p class="text-xl text-on-surface-variant font-body font-light leading-relaxed">
+                A curated collection of moments from our space. Capturing the interplay of light, the texture of artisan grain, and the quiet rhythm of our daily service.
+            </p>
+</section>
+<!-- Masonry Gallery -->
+<div class="gallery-masonry">
+<!-- Item 1: Interior -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="wide shot of a sun-drenched minimalist cafe interior with large windows, light wood furniture, and soft morning shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZULs79ZJYXjGQHAbHgB52XA8GRKDoqSivL8clhyOHxtCpJrysNIk4O1I67MNx3h9rT5BZXouiKGtL9o81-oACpfLTvRgo6bbRFZefO1AnMyUNYXHm8tw7CyjLUUUss2IcNuPw6MdUgoNSZVb9Mir4ZXUktBhVvTywQPks-QJKOjm1RwZyYCV-YBDbo6RscM3fw8sStG6XvRuiPUS_2GL_eSiYPtx3LIIXUYy0iZcpAe-rcCxMCtCzNg4XeqmpxNc9QV_Hnvmjah8"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Atmosphere</span>
+<h3 class="serif text-xl mt-2 italic">Morning Light over Oak</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">The first light of day hitting our central communal table.</p>
+</div>
+</div>
+</div>
+<!-- Item 2: Coffee -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="close-up of exquisite latte art in a ceramic cup on a dark stone coaster with cinematic depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxqNoSmmz3c31rNo1ZTjcnee2paHMQs26kQ1EKCdV4_k4LsScGB2epFez2psRSxsA3RgBi72ilu6hE50R1asTBiuwjPZOi5UPkEOhVRmQANeZ1_JQK5CCGbGB2ltfFAe-4soUwEJQClQEg_ZMwnJuKo_QHSLsrgDFa4Fm59Mt9eV3Q0RdB7qEETXcspvDacW9vYHdDg_GCypEJIyI-HhUTQixWbBipYSF6ZNHu7EiMgCtSPReBZyKPLPLlCsKNIMfrP1mbuCngeg0"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Craft</span>
+<h3 class="serif text-xl mt-2 italic">The Perfect Rosetta</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Precision and temperature meet in every pour.</p>
+</div>
+</div>
+</div>
+<!-- Item 3: Pastry -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="golden brown flaky croissant on a marble surface with scattered crumbs and soft side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLK9fvCBWxJHN8-uTLZEQfN-nNLK7Ed9FN-86v2egow2hB_9sFytmK4eSbIgidGD2aiplYzZd0k1worXQ3Y_BGyRyugFMZ__6f12hAr-It2P053PuJZOIo9oDtZmST_EFXxP97EKjhOpKEAXOo_rwrAq8YVZMfafGNhQSBzlNGO7x_z03UbASfdgUnu7iIyprGozVMxImhuP8qUhb3CHW6IbyywpGCXhgN_kW89Ik1Hf0roDNL_xy2wUmvrCexIlfHUFOYSLaVG5I"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Grain</span>
+<h3 class="serif text-xl mt-2 italic">Laminated Layers</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Three days of patient preparation for one perfect bite.</p>
+</div>
+</div>
+</div>
+<!-- Item 4: People -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="a person reading a book in a cozy cafe corner with a steaming cup of coffee and warm amber lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwnAXNRRFYz__KcZ7p2M-JQVhtecGNdRCPM0gfUoL8ZvyWUwBg_h71CJNSYD1XUPKismN483vBJKcQ1h8mjUgevku_c3-3bE-KoIsHNSiLvoHlDSn1wMOJBHhPEAXsijR3u4O25nh87MA1PfUTlV28iieNhw2w0-TbZW-BroDxNqXpnkxWZtZI0viKDHQi2U0LugZsNCGnKi0ey0-9igEKumN1h2SgkxoJ1jo8Iin36wfuX6Uaiv7FaruHCwMUXc2chw1x_7mLWEU"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Presence</span>
+<h3 class="serif text-xl mt-2 italic">Solo Dialogue</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Finding a moment of stillness in a hurried world.</p>
+</div>
+</div>
+</div>
+<!-- Item 5: Detail -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="macro shot of specialty coffee beans spilling out of a hessian sack with rich brown tones and sharp focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3HhuGcVhzTuAgB9bJfFvZRL3wVkQ9M0sT_gOGJF-M47h1mAUJ7Gw5nUYg9o81xA7_Nx1zKQkvyUkzaX3cZ9qmHXhRjAuSzhT40ZEwlpY9iCl0X0xwgbyTXXoFkF67CI0sdaeJNwqxni2J6WUWQfhWIjy--B_vDAtnlgKIlfZlgCI81oVFffAFco3NUURwpFUsgc-pURvYyAHLfdzsSrqb0qVSAdXezfNCRlJ_lo7CCg7YDthl2aNm0TOHvPRSge8YHIMl88CRqiI"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Origin</span>
+<h3 class="serif text-xl mt-2 italic">Ethical Harvest</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Single-origin beans sourced directly from independent farmers.</p>
+</div>
+</div>
+</div>
+<!-- Item 6: Interior/Barista -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="barista in a leather apron carefully tamping espresso grounds in a professional espresso machine" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6eIEaDXqH_E1JFZ7925EaP4VYn_I_Z4X-xW920TUoUrjW5f-fVnslxf2QUSrhFmFD3qDLdB7SFWu3MK0b80EqCRQXr3hZbjV_4r9zijptlM3ux-d6sdoSofq5_xB4vr769-wYJRM-nUUQgyZNzL8dnNmscq4JnoqqBqpoQaeDuRfDB9njxfR7SE-2fbvJ52C4GhJ_zshm2vkZqjRsXN6uxDlfqjUfZLkCJgQLv4tuhjCSN8PTIwXgTHCRqUIhr2CFOQR7B2XATu0"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Ritual</span>
+<h3 class="serif text-xl mt-2 italic">The Tamp</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Uniform pressure for the ultimate extraction.</p>
+</div>
+</div>
+</div>
+<!-- Item 7: Exterior/Entry -->
+<div class="gallery-item group">
+<div class="bg-surface-container-low rounded-lg overflow-hidden transition-all duration-500 hover:shadow-2xl">
+<img class="w-full h-auto object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="vintage storefront of a cafe with black trim and elegant serif gold lettering on the glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkcveqg9amsJhLQSr7HF90ibxUXByv54U1NVgZ_cK1tBbE-29yi60E0IRngf8wJ9I0RKZPZ5iWKUD8eOIw61Mo0o-DUXDeDhxN1YEfe0WZAkxLxPmyy42jMBMEE_En3_VOLwMfZ8Gm2GweXD7M74N-RKkJxPN5Ccdu9NC34906NiI2rnpUSn0WtMTsqScFg8m0cNI7Me5sTkRWltvEv1GImbWs6jB6hF0CrORIKSo0qhBA6LdzeNnydt7l-atwr3U2uhCk20Bi-cE"/>
+<div class="p-6">
+<span class="text-[10px] uppercase tracking-widest text-secondary font-bold">Identity</span>
+<h3 class="serif text-xl mt-2 italic">The Threshold</h3>
+<p class="text-on-surface-variant text-sm mt-2 font-light">Welcome to the sanctuary of the sensory curator.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Featured Section: Aroma Card (Custom Component) -->
+<section class="mt-32 mb-12">
+<div class="bg-surface-container-low p-12 relative overflow-visible flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 relative z-10 -mt-24 md:mt-0">
+<img class="rounded-lg shadow-2xl aspect-[4/5] object-cover" data-alt="tall glass of specialty iced coffee with milk swirls and ice cubes, dramatic lighting on a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXgXud2h-r9GpEgurIhms0Bqls8UeERHKhPa-pUUuCUE2Ifcb5pGH4kaCaHC6-99a60QicpJCcdgkfj_8UjjJr3UepW1kOhgAK3xpcIY1kNVPvl3grqEdkzN1CFIu3wI4mCYHSRFIv3QZaKt8rx7AIG0HBAOuGByAMRe4oow7iNJtukVWTXJWX-beAXXbuKR7_-ml3i9irGHS2_m0aPOCTsNSP7E-u50rYNwKl8y1ddOO-LFcoSfnn9vSFFpHuzF6ceg_PtYH-Wro"/>
+</div>
+<div class="w-full md:w-1/2 space-y-6">
+<span class="text-sm font-label uppercase tracking-widest text-secondary">Seasonal Highlight</span>
+<h2 class="text-5xl italic serif">The Smoked Cold Brew</h2>
+<p class="text-lg text-on-surface-variant font-light">Our signature summer offering. 12-hour cold extraction infused with cherry wood smoke and finished with a float of organic cream. A sensory journey in every sip.</p>
+<div class="text-3xl text-secondary serif">$9.50</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-label font-semibold hover:opacity-90 transition-all">
+                        Reserve a Table
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 bg-stone-100 dark:bg-stone-950 border-t-0">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<a href="index.html" class="text-xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<div class="flex gap-12 font-sans text-xs uppercase tracking-widest">
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Instagram</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Facebook</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Privacy</a>
+<a class="text-stone-500 dark:text-stone-500 hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="#">Terms</a>
+</div>
+<div class="text-stone-500 dark:text-stone-500 font-sans text-xs uppercase tracking-widest">
+                © 2024 The Editorial Café. Curated with Intention.
+            </div>
+</div>
+</footer>
+</body></html>

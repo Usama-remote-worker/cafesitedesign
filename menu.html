@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#e4e2de",
+                    "on-primary-fixed-variant": "#5c403a",
+                    "on-primary-container": "#c19c94",
+                    "on-secondary-fixed-variant": "#7c2e00",
+                    "on-error-container": "#93000a",
+                    "on-surface-variant": "#504442",
+                    "on-tertiary-fixed": "#301400",
+                    "inverse-surface": "#30312e",
+                    "secondary-container": "#fc7127",
+                    "surface": "#fbf9f5",
+                    "primary-container": "#4e342e",
+                    "surface-dim": "#dbdad6",
+                    "surface-container": "#efeeea",
+                    "on-tertiary-fixed-variant": "#713700",
+                    "on-tertiary": "#ffffff",
+                    "inverse-primary": "#e5beb5",
+                    "primary-fixed": "#ffdad2",
+                    "on-surface": "#1b1c1a",
+                    "error": "#ba1a1a",
+                    "surface-bright": "#fbf9f5",
+                    "on-error": "#ffffff",
+                    "tertiary": "#3e1b00",
+                    "primary": "#361f1a",
+                    "secondary-fixed-dim": "#ffb595",
+                    "outline-variant": "#d4c3bf",
+                    "on-primary": "#ffffff",
+                    "background": "#fbf9f5",
+                    "surface-container-high": "#eae8e4",
+                    "secondary-fixed": "#ffdbcd",
+                    "primary-fixed-dim": "#e5beb5",
+                    "on-secondary-container": "#5c2000",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e4e2de",
+                    "surface-container-low": "#f5f3ef",
+                    "outline": "#827471",
+                    "surface-tint": "#755750",
+                    "secondary": "#a23f00",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary-container": "#f4892d",
+                    "tertiary-container": "#5e2d00",
+                    "on-secondary": "#ffffff",
+                    "tertiary-fixed": "#ffdcc5",
+                    "tertiary-fixed-dim": "#ffb783",
+                    "on-secondary-fixed": "#351000",
+                    "on-primary-fixed": "#2b1611",
+                    "inverse-on-surface": "#f2f0ed",
+                    "surface-container-lowest": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #fbf9f5; color: #1b1c1a; }
+        .font-serif { font-family: 'Noto Serif', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation -->
+<header class="bg-stone-50/80 backdrop-blur-2xl dark:bg-stone-950/80 fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-8 py-5 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-amber-900 dark:text-amber-500 font-bold border-b border-amber-900 dark:border-amber-500 pb-1" href="menu.html">Menu</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="about.html">About</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="gallery.html">Gallery</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-stone-900 dark:hover:text-stone-100 transition-colors" href="contact.html">Contact</a>
+</nav>
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-lg text-sm font-semibold hover:opacity-80 transition-opacity duration-300 scale-95 active:scale-90 transition-transform">
+                Order Now
+            </button>
+</div>
+</header>
+<main class="pt-32 pb-24">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-8 mb-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div class="max-w-xl">
+<span class="font-label text-secondary uppercase tracking-widest text-xs mb-4 block">The Daily Edition</span>
+<h1 class="font-serif italic text-6xl md:text-7xl mb-8 leading-tight">A Curated Menu of Sensory Rituals</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed mb-8">Every bean is selected with intentionality, every pastry crafted with the precision of an editor's pen. Welcome to our seasonal collection.</p>
+</div>
+<div class="relative h-[500px] overflow-hidden rounded-xl">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Close-up of a perfectly poured latte with intricate heart art sitting on a textured stone surface with warm morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEU4G_YYPx2hWK-6OAsYVSXDf7-ctJifh__BJxXum4rxS1I2kAnq1NC-wzIBnqk-j3EOuHZdbOIa5D_nAw2guVUgbyC2dcVji_BA-QCdOoMGeiUhhPuUug_V6Wne3lwHcBlQ6LreRXiOgmF0DDPRIiurvwsJtvd17gkH-fEqoUecaxluFrULWoHiSISjuVH6QhAYWO-kjXRoySYCbtd1ZukqjnNYW3rMCS6PJYiIcZR_O1cI5l_CX1Siao0IGTlMpKjY_LlIvabXM"/>
+</div>
+</div>
+</section>
+<!-- Menu Navigation - Quick Scroll -->
+<section class="max-w-7xl mx-auto px-8 mb-16">
+<div class="flex flex-wrap gap-4 border-b border-outline-variant/20 pb-4">
+<a class="text-sm font-semibold tracking-wide text-primary hover:text-secondary transition-colors" href="#coffee">CURATED COFFEE</a>
+<a class="text-sm font-semibold tracking-wide text-primary hover:text-secondary transition-colors" href="#lattes">SIGNATURE LATTES</a>
+<a class="text-sm font-semibold tracking-wide text-primary hover:text-secondary transition-colors" href="#pastries">ARTISAN PASTRIES</a>
+<a class="text-sm font-semibold tracking-wide text-primary hover:text-secondary transition-colors" href="#seasonal">SEASONAL BITES</a>
+</div>
+</section>
+<!-- Curated Coffee Category -->
+<section class="bg-surface-container-low py-24 mb-24" id="coffee">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div>
+<h2 class="font-serif italic text-4xl mb-4">Curated Coffee</h2>
+<p class="text-on-surface-variant max-w-md">Single-origin beans, roasted in small batches to preserve their distinct geographic narrative.</p>
+</div>
+<div class="text-right hidden md:block">
+<span class="material-symbols-outlined text-4xl text-primary opacity-20">coffee</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Menu Item -->
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-serif text-xl group-hover:text-secondary transition-colors">Ethical Ethiopian Yirgacheffe</h3>
+<span class="text-secondary font-semibold">$6.50</span>
+</div>
+<p class="text-on-surface-variant text-sm italic">Notes of jasmine, lemon zest, and sweet honey. Clean finish.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-serif text-xl group-hover:text-secondary transition-colors">The Editor's Pour Over</h3>
+<span class="text-secondary font-semibold">$7.00</span>
+</div>
+<p class="text-on-surface-variant text-sm italic">Rotating micro-lot selection. Currently: Colombian Pink Bourbon.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline mb-2">
+<h3 class="font-serif text-xl group-hover:text-secondary transition-colors">Black Paper Cold Brew</h3>
+<span class="text-secondary font-semibold">$5.50</span>
+</div>
+<p class="text-on-surface-variant text-sm italic">18-hour steep. Velvety body with cacao and toasted oak undertones.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Signature Lattes (The "Aroma Card" featured layout) -->
+<section class="max-w-7xl mx-auto px-8 mb-32" id="lattes">
+<h2 class="font-serif italic text-4xl mb-16">Signature Lattes</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Aroma Card 1 -->
+<div class="bg-surface-container-lowest p-8 flex flex-col md:flex-row gap-8 items-center shadow-none border-none">
+<div class="w-full md:w-2/5 aspect-[4/5] overflow-hidden rounded-lg -mt-12 md:-ml-12 shadow-xl">
+<img class="w-full h-full object-cover" data-alt="Artistic overhead shot of a lavender infused latte with dried lavender sprigs on a rustic wooden tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKjMeJozUFHcEoNtdNjADSujfBAQTeAJfZrnO7EmV_-FkzQp1Q18Mo4pweHE51684u8OKCFufg_mgfTrrr4XeJNJVKywqNLMfN93niC2qoHrR4S7931eET822_SwH49JShktD4nX_CWHYwOk2U9uJFb44HuvLEN91hWjMHenhMnajkZZ7uQBSJXrod8u4BVE_CTVLC-Q1RVyOX89TXfPU305-wn9Ytmsg0sL68PqbVhrKpLFwI3LA9UDc90SE9Hmmyqf9RHKYS174"/>
+</div>
+<div class="flex-1">
+<h3 class="font-serif text-2xl mb-2 italic">The Lavender Manuscript</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">House-made organic lavender syrup, double-shot espresso, and steamed oat milk. Finished with a dried sprig.</p>
+<div class="text-secondary font-bold text-xl">$7.50</div>
+</div>
+</div>
+<!-- Aroma Card 2 -->
+<div class="bg-surface-container-lowest p-8 flex flex-col md:flex-row gap-8 items-center shadow-none border-none">
+<div class="w-full md:w-2/5 aspect-[4/5] overflow-hidden rounded-lg -mt-12 md:-ml-12 shadow-xl">
+<img class="w-full h-full object-cover" data-alt="Golden turmeric latte in a ceramic mug with honeycomb pattern and a stick of cinnamon" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuZ480khm4x3VttcxnkDWWkp8Vr6fQvxI_YFEpSiEVQtcY4VpA2pk_vR5pDONFKMhRsv9zqycxiG9bduPG_Q_gLYfuMvBh1jcBnc_WR5C1cqnYcl3g80hvS41pgnvLc7Ww7gxrUwnFyPoWKSTdQP0ZrjlGtddF_MSK2MDUUIF3TqhL658rCrZe9K9AaBKB-GmBkemJBP4pJJawHHI1dA1dRef5tgA1RLizxDdym7URj0D9xulgyNS32Qlj1N9hs1YBapP4qXMg5XQ"/>
+</div>
+<div class="flex-1">
+<h3 class="font-serif text-2xl mb-2 italic">Terracotta Gold</h3>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Turmeric, ginger, and cardamom blend with wildflower honey. A warm, earthy embrace for the senses.</p>
+<div class="text-secondary font-bold text-xl">$8.00</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Artisan Pastries (Editorial Grid) -->
+<section class="bg-surface-container-low py-24 mb-24" id="pastries">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<div class="lg:col-span-4">
+<h2 class="font-serif italic text-4xl mb-6">Artisan Pastries</h2>
+<p class="text-on-surface-variant mb-8">Baked daily at dawn. High-hydration doughs and organic butter for that perfect architectural flake.</p>
+<div class="h-px w-24 bg-primary mb-8"></div>
+<div class="space-y-8">
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="font-serif text-lg">Croissant de Beurre</h4>
+<span class="text-secondary font-medium">$5.00</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">36-layer lamination with Normandy butter.</p>
+</div>
+<div class="group">
+<div class="flex justify-between items-baseline">
+<h4 class="font-serif text-lg">Orange Blossom Brioche</h4>
+<span class="text-secondary font-medium">$6.50</span>
+</div>
+<p class="text-xs text-on-surface-variant mt-1">Tender crumb infused with floral citrus essence.</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-lowest p-6 rounded-lg">
+<img class="w-full h-48 object-cover rounded mb-6" data-alt="Close up of a dark chocolate almond pain au chocolat on a white marble slab with scattered crumbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJucxOHe9Ah_UjkWaODEfmMhX-eabbE_LFRbsu16XJYfJwW4f0PMJKbi3tabKK-NWRL9m9fjOmy9aEWX-UT1e_zvtTi384vGNplDT7UkRGxwdt6MKNZEyseloKoP0j8dr8Ed0CZNtuDXlqAjGkjGDbpKY2Du2hGgxnQN1nTWS-sjzqPtg6r4qF5Ai2o5Q_f4EtL_zdyfvJZdlcB8QyvU8k8aTqLaOuLzk51-BIxOM0pNGJyhJrseyky-faTQnOU50v7R5LMwcj7IY"/>
+<h4 class="font-serif text-xl mb-2">Ink-Black Pain au Chocolat</h4>
+<p class="text-on-surface-variant text-sm mb-4 italic">72% dark Venezuelan chocolate nestled in a charcoal-infused puff pastry.</p>
+<span class="text-secondary font-bold">$7.25</span>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-lg mt-0 md:mt-12">
+<img class="w-full h-48 object-cover rounded mb-6" data-alt="Dainty raspberry pistachio tartlets with vibrant red fruit and green nuts on a minimalist tray" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBO1tArvtKxRnUp9P-NY-RL83yKXWBbJUsF59aayLcjwm014jFR24pwQYX_wEDV7etSFwpFX7DtiEfZ6SAi3e51FyybfrGoJZZeBqbIqKNbThRmHsOHfu2AgGPflNcj7nCieDmP_QIr9YoyIQjSoMIcJDADtb-gWwGI13WOq0Pp0aKCX0v-tyfwMU3AvycjHGovX_f1lrm8RxhQ-7jMvCyempkuHr3I3uPohCE62SOlDysy-IcDQscnN5jLquj4J06bNMHzA5UdpTo"/>
+<h4 class="font-serif text-xl mb-2">Pistachio Narrative Tart</h4>
+<p class="text-on-surface-variant text-sm mb-4 italic">Crushed Sicilian pistachios, raspberry coulis, and white chocolate ganache.</p>
+<span class="text-secondary font-bold">$8.50</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Seasonal Bites -->
+<section class="max-w-7xl mx-auto px-8 mb-24" id="seasonal">
+<div class="text-center mb-16">
+<h2 class="font-serif italic text-4xl mb-4">Seasonal Bites</h2>
+<p class="text-on-surface-variant">Small plates designed to complement your reading and conversation.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="flex gap-6 items-start">
+<span class="font-serif italic text-3xl text-outline-variant">01</span>
+<div>
+<h4 class="font-serif text-2xl mb-2">Avocado Prose</h4>
+<p class="text-on-surface-variant mb-4 leading-relaxed">Sourdough base, smashed hass avocado, red pepper flakes, micro-greens, and a drizzle of cold-pressed lemon oil.</p>
+<span class="text-secondary font-bold">$14.00</span>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<span class="font-serif italic text-3xl text-outline-variant">02</span>
+<div>
+<h4 class="font-serif text-2xl mb-2">The Burrata Preface</h4>
+<p class="text-on-surface-variant mb-4 leading-relaxed">Fresh burrata, heirloom tomatoes, basil oil, and balsamic reduction. Served with toasted focaccia.</p>
+<span class="text-secondary font-bold">$16.50</span>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<span class="font-serif italic text-3xl text-outline-variant">03</span>
+<div>
+<h4 class="font-serif text-2xl mb-2">Honeyed Ricotta Chapters</h4>
+<p class="text-on-surface-variant mb-4 leading-relaxed">Whipped ricotta, wild figs, thyme, and chestnut honey on multi-grain rustic bread.</p>
+<span class="text-secondary font-bold">$13.00</span>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<span class="font-serif italic text-3xl text-outline-variant">04</span>
+<div>
+<h4 class="font-serif text-2xl mb-2">Morning Poem Bowl</h4>
+<p class="text-on-surface-variant mb-4 leading-relaxed">Greek yogurt, house-made cardamom granola, seasonal berries, and edible flower petals.</p>
+<span class="text-secondary font-bold">$12.50</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="max-w-5xl mx-auto px-8">
+<div class="bg-primary text-on-primary rounded-xl p-12 text-center relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary to-primary-container opacity-50"></div>
+<div class="relative z-10">
+<h2 class="font-serif italic text-4xl mb-6">Enjoy our Curations at Home</h2>
+<p class="text-on-primary-container text-lg mb-8 max-w-2xl mx-auto">Subscribe to our monthly bean selection and have the world's finest origins delivered to your doorstep.</p>
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-lg font-bold tracking-widest uppercase text-xs hover:opacity-90 transition-opacity">
+                        Join the Subscription
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-stone-100 dark:bg-stone-950 w-full py-16">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<a href="index.html" class="text-xl font-serif italic text-stone-900 dark:text-stone-50 block">The Editorial Café</a>
+<div class="flex gap-8">
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-stone-900 transition-colors" href="#">Instagram</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-stone-900 transition-colors" href="#">Facebook</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-stone-900 transition-colors" href="#">Privacy</a>
+<a class="font-sans text-xs uppercase tracking-widest text-stone-500 hover:text-stone-900 transition-colors" href="#">Terms</a>
+</div>
+<div class="font-sans text-xs uppercase tracking-widest text-stone-500">
+                © 2024 The Editorial Café. Curated with Intention.
+            </div>
+</div>
+</footer>
+</body></html>
